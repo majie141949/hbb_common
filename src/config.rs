@@ -2792,6 +2792,11 @@ pub mod keys {
     pub const OPTION_SYNC_AB_WITH_RECENT_SESSIONS: &str = "sync-ab-with-recent-sessions";
     pub const OPTION_SYNC_AB_TAGS: &str = "sync-ab-tags";
     pub const OPTION_FILTER_AB_BY_INTERSECTION: &str = "filter-ab-by-intersection";
+    pub const OPTION_TOUCH_SENSITIVITY: &str = "touch-sensitivity";
+    pub const OPTION_TOUCH_BASE_MULTIPLIER: &str = "touch-base-multiplier";
+    pub const OPTION_TOUCH_ACCELERATION_FACTOR: &str = "touch-acceleration-factor";
+    pub const OPTION_TOUCH_SMOOTHING_ALPHA: &str = "touch-smoothing-alpha";
+    pub const OPTION_TOUCH_PREDICTION_WEIGHT: &str = "touch-prediction-weight";
     pub const OPTION_ACCESS_MODE: &str = "access-mode";
     pub const OPTION_ENABLE_KEYBOARD: &str = "enable-keyboard";
     pub const OPTION_ENABLE_CLIPBOARD: &str = "enable-clipboard";
